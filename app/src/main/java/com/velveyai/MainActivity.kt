@@ -99,8 +99,7 @@ private fun VelveyApp() {
                     "Home" -> {
                         Spacer(Modifier.height(24.dp))
                         Text("VELVEYAI", color = Violet, fontSize = 12.sp, fontWeight = FontWeight.Bold, letterSpacing = 3.sp)
-                        Text("A little world
-just for you.", color = Color.White, fontSize = 32.sp, lineHeight = 38.sp, fontWeight = FontWeight.Bold)
+                        Text("A little world\\njust for you.", color = Color.White, fontSize = 32.sp, lineHeight = 38.sp, fontWeight = FontWeight.Bold)
                         Spacer(Modifier.height(22.dp))
                         SearchField(query, { query = it })
                         Spacer(Modifier.height(24.dp))
